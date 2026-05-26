@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #2ecc71;
+  --color-accent: #f39c12;
+}
+
+html,
+body {
+  background-color: #eef1f0;
+  color: #2c3e50;
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Ẩn thanh cuộn cho cảm giác giống app native */
+::-webkit-scrollbar {
+  width: 0;
+  background: transparent;
+}
+
+/* Vùng app giới hạn chiều rộng giống điện thoại */
+.app-shell {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  background-color: #f8faf9;
+  position: relative;
+}
+
+.no-tap-highlight {
+  -webkit-tap-highlight-color: transparent;
+}
